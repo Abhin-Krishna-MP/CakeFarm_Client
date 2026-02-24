@@ -1,0 +1,71 @@
+@import "../../styles/global";
+
+.dropDown {
+  height: max-content;
+  width: fit-content;
+  position: relative;
+
+  > button {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    color: $text-primary;
+    border: 1.5px solid #E5E5E5;
+    background: #FFFFFF;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: background 0.2s, border-color 0.2s;
+    min-height: 36px;
+
+    svg { font-size: 1rem; }
+
+    &:hover {
+      background: rgba(253,187,46,0.08);
+      border-color: rgba(253,187,46,0.4);
+      color: #1A1A1A;
+    }
+  }
+
+  ul {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    z-index: 100;
+    min-width: 140px;
+    padding: 0.4rem;
+    background: #FFFFFF;
+    border: 1.5px solid #EBEBEB;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.10);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    overflow: hidden;
+
+    li {
+      padding: 0.5rem 0.75rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: $text-2-primary;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: background 0.15s, color 0.15s;
+      white-space: nowrap;
+
+      &:hover {
+        background: #F8F6F0;
+        color: $text-primary;
+      }
+
+      &.selected {
+        background: rgba(253,187,46,0.12);
+        color: #1A1A1A;
+        font-weight: 600;
+      }
+    }
+  }
+}
