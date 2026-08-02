@@ -21,7 +21,7 @@ const LEGAL_LINKS = [
   { id: "terms",    label: "Terms & Conditions"    },
   { id: "customer", label: "Customer Service"      },
   { id: "legal",    label: "Legal & Privacy"       },
-  { id: "refund",   label: "Refund & Cancellation" },
+  { id: "refund",   label: "Refund, Cancellation & Shipping" },
   { id: "fssai",    label: "FSSAI License"          },
 ];
 
@@ -109,8 +109,8 @@ THE WEBSITE, INCLUDING ALL SERVICES, FEATURES, CONTENT, AND MATERIALS, ARE PROVI
 10. Limitation of Liability
 IN NO EVENT SHALL CAKEFARM, ITS AFFILIATES, DIRECTORS, OFFICERS, EMPLOYEES, OR AGENTS BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES ARISING FROM, OR DIRECTLY OR INDIRECTLY RELATED TO, THE USE OF, OR THE INABILITY TO USE, THE WEBSITE OR ITS CONTENT, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. IN NO EVENT SHALL OUR TOTAL AGGREGATE LIABILITY TO YOU FOR ALL DAMAGES, LOSSES, AND CAUSES OF ACTION EXCEED THE AMOUNT PAID BY YOU TO US FOR YOUR PURCHASE OF PRODUCTS VIA THE WEBSITE.
 
-11. Applicable Laws and Miscellaneous
-We control and operate the Website from our offices in Kerala, India. We do not represent that materials on the Website are appropriate or available for use in other locations. These Terms and Conditions shall be governed by the laws of Kerala, India. You agree that any cause of action that may arise under these Terms and Conditions shall be commenced and heard in the appropriate courts located within Kerala, India.
+11. Applicable Law
+This website operates under and is governed by the laws of India. We do not represent that materials on the Website are appropriate or available for use in other locations. Any disputes or causes of action that may arise under these Terms and Conditions or the use of this website shall be subject to the exclusive jurisdiction of the courts in Kerala, India.
 
 12. Changes and Termination
 We reserve the right, at our sole discretion, to change, modify, add, or remove any portion of these Terms and Conditions at any time. Your continued use of the Website after any changes are posted will be considered acceptance of those changes. We may also terminate, change, suspend, or discontinue any aspect of the Website or restrict your access at any time without notice or liability.`,
@@ -195,22 +195,17 @@ Phone: +91 80899 89966 / +91 487 2421242
 Address: Cake Farm, Palakkad Road, Kizhakkumpattukara, Thrissur, Kerala - 680005, India`,
   },
   refund: {
-    title: "Refund & Cancellation Policy",
-    text: `Order Cancellations
-At Cake Farm, we understand that plans can change. You may cancel your order up to 24 hours before your scheduled delivery or event time to receive a partial or full refund, depending on the nature of the order.
+    title: "Refund, Cancellation, and Shipping Policy",
+    text: `As a bakery specializing in perishable goods like cakes and muffins, Cake Farm enforces the following policies to ensure the highest quality of service.
 
-To request a cancellation, please immediately contact our support team at infocakefarmtcr@gmail.com or call us at +91 80899 89966.
+Cancellation
+Orders can only be cancelled up to 24 hours before the scheduled delivery date. No cancellations are allowed once the baking process has started or the order is dispatched.
 
-Late Cancellations & Non-Refundable Items
-Because our cakes and bakery items are made fresh to order, cancellations made within 24 hours of the scheduled time, or after the preparation of your order has already begun, are generally not eligible for a refund.
+Refunds
+Refunds are only provided if the wrong item is delivered or if the product is severely damaged upon arrival. Photographic proof of the issue is required within a few hours of delivery. Standard refunds take 5-7 business days to process to the original payment method.
 
-Additionally, custom-designed cakes, large event catering, or bulk orders may require a non-refundable advance payment to cover the specialized ingredients and preparation time.
-
-Refund Processing
-If your cancellation is eligible for a refund, the amount will be processed and credited back to your original payment method within 7 business days. Please note that your bank or credit card company may take additional time to officially post the refund to your account.
-
-Quality Guarantee
-We take immense pride in our baking. If you receive an order that is incorrect, damaged, or falls below our quality standards, please contact us within 2 hours of delivery with a photo of the item. We will work with you to provide a suitable resolution, which may include a replacement or a refund.`,
+Shipping/Delivery
+All deliveries are handled locally to preserve freshness. Delivery times are genuine estimates and may vary due to unforeseen traffic or weather conditions. The customer is responsible for providing the correct delivery address to ensure successful delivery.`,
   },
   fssai: {
     title: "FSSAI License & Food Safety",
