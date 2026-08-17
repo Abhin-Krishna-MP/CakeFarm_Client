@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import "./login.scss";
 import { loginBgMobile, loginBgDesktop } from "../../constants/index.js";
 import { motion } from "framer-motion";
+import LegalFooter from "../../components/legalFooter/LegalFooter";
 
 export default function Login() {
   const [loading, setLoading] = useState(false);
@@ -41,6 +42,7 @@ export default function Login() {
             </>
           )}
         </button>
+        <LegalFooter className="login__legal-links" />
       </div>
     </div>
   );

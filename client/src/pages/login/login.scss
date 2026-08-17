@@ -134,3 +134,22 @@
     animation: spin 0.75s linear infinite;
   }
 }
+
+// ─── Legal Footer Override for Login ──────────────────────────────────────────
+.login__legal-links {
+  margin-top: 1.5rem;
+  max-width: 500px;
+  width: 100%;
+  align-self: center;
+
+  .legal-link-btn {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration-color: rgba(255, 255, 255, 0.2);
+
+    &:hover {
+      color: rgba(255, 255, 255, 1);
+      background: rgba(255, 255, 255, 0.1);
+      text-decoration-color: rgba(255, 255, 255, 0.5);
+    }
+  }
+}

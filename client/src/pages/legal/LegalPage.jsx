@@ -1,6 +1,6 @@
 import React from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import { MODAL_CONTENT, renderModalContent } from "../profile/Profile";
+import { MODAL_CONTENT, renderModalContent } from "../../components/legalFooter/LegalFooter";
 import "./legal.scss";
 
 export default function LegalPage() {
